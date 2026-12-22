@@ -1,0 +1,12 @@
+[project]
+name = "agent-evals"
+version = "0.1.0"
+description = "Evaluations you would bet on, and measuring whether a harness change actually helped."
+requires-python = ">=3.11"
+dependencies = ["torch"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
